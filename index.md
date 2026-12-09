@@ -2,6 +2,9 @@
 layout: single
 author_profile: true
 title: "Welcome to my Homepage!"
+header:
+  overlay_image: /images/orion.jpg
+  caption: "Image Credit: NASA, STScI, Caltech/IPAC"
 ---
 
 # About Me

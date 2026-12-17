@@ -22,3 +22,4 @@ Previous projects
 - Using simulation data from Cosmic Reionization on Computers (CROC) to parametrize the timing of reionization
 
 ![orion-nebula-roman](/images/orion.jpg)
+Image Credit: NASA, STScI, Caltech/IPAC

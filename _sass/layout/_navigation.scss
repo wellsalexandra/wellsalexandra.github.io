@@ -455,3 +455,15 @@
     }
   }
 }
+
+
+/* Keep site title on the left, push page links to the right */
+.greedy-nav .visible-links {
+  display: flex;
+  width: 100%;
+}
+
+.greedy-nav .visible-links li:first-child {
+  margin-right: auto;
+}
+

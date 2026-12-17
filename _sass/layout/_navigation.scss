@@ -220,15 +220,15 @@
         }
       }
 
-      // &:last-child {
-      //   a {
-      //     margin-right: 0;
-      //   }
-      // }
-
-       &:nth-child(2) {
-        padding-left: 200px;
+      &:last-child {
+        a {
+          margin-right: 0;
+        }
       }
+
+      //  &:nth-child(2) {
+      //   padding-left: 200px;
+      // }
     }
 
     #theme-toggle {

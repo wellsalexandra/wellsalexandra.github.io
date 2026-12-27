@@ -21,3 +21,6 @@ author_profile: true
 * DESI Collaboration Meeting Spotlight Talk (Oral) 					          07/2026
 * ESPA Science-on-Tap Talk (Oral) 							          10/2026
 
+
+![desi-collab-meeting](/images/desi-meet.jpg)
+DESI Summer 2026 Collaboration Meeting 

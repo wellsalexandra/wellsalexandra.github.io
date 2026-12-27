@@ -23,4 +23,4 @@ author_profile: true
 
 
 ![desi-collab-meeting](/images/desi-meet.jpg)
-DESI Summer 2026 Collaboration Meeting 
+Michigan Crew at the DESI Summer 2026 Collaboration Meeting 

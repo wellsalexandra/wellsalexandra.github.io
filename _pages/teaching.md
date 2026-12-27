@@ -25,7 +25,7 @@ Graduate Student Instructor, University of Michigan
 Teaching Assistant, Ohio University
 =====
 
-* Physics 2051 Fall 2024
+* PHYSICS 2051 Fall 2024
   * Assisted lectures of calculus-based general physics I course  
   * Tutored students in physics and math through Academic Achievement Center
 

@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-I'm a cosmologist interested in the large-scale structure of our universe. My work focuses on data from the Dark Energy Spectroscopic Instrument (DESI) to place better constraints on the nature of dark energy. Take a look at the projects I'm involved in and feel free to reach out!  
+Welcome to my page! I'm a cosmologist interested in the large-scale structure of our universe. My work focuses on data from the Dark Energy Spectroscopic Instrument (DESI) to place better constraints on the nature of dark energy. Take a look at the projects I'm involved in and feel free to reach out!  
 
 Current projects: 
 ======

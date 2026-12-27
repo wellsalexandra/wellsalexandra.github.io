@@ -11,35 +11,26 @@ redirect_from:
 
 Education
 ======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+* Ph.D in Physics, University of Michigan (in progress)
+* B.S. in Astrophysics, Ohio University, 2021
 
 Work experience
 ======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+* 2024-2025: Honors Thesis
+  * Project: Joint Analysis of Redshift-Space Clustering, Projected Galaxy Clustering, and 
+Galaxy-Galaxy Lensing on Small-Scale Mock Measurements
+  * Ohio University
+  * Mentors: Prof. Johannes U. Lange, Prof. Hee-Jong Seo, Prof. Camille Avestruz  
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+* Summer 2024: NSF-IREU Intern (through the University of Florida)
+  * Project: Formation and Evolution of Millisecond Pulsar-White Dwarf Binaries
+  * Cardiff University
+  * Mentors: Prof. Fabio Antonini, Prof. Debatri Chattopadhyay
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+* Summer 2023: NSF-REU Intern
+  * Project: Emergence of the Temperature-Density Relation in the Intergalactic Medium
+  * University of Michigan
+  * Mentors: Prof. Camille Avestruz, Prof. Nickolay Gnedin, Dr. David Robinson
 
 Publications
 ======

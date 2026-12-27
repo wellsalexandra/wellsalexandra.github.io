@@ -1,7 +1,7 @@
 ---
 layout: archive
 title: "Involvement and outreach"
-permalink: /involvement/
+permalink: /
 author_profile: true
 ---
 

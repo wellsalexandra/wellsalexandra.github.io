@@ -34,22 +34,41 @@ Galaxy-Galaxy Lensing on Small-Scale Mock Measurements
 
 Publications
 ======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
+
   
 Talks
 ======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
+* DESI Collaboration Meeting Parallel Talk  					          12/2024
+* American Astronomical Society 245th Meeting  				          01/2025
+* DESI Collaboration Meeting Spotlight Talk  					          07/2026
+* ESPA Science-on-Tap Talk 					                            10/2026
   
 Teaching
 ======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
+
+Graduate Student Instructor, University of Michigan:
+
+* PHYSICS 250 - Physics for the Life Sciences II    		        	      	 	       Fall 2026
+  * Assisted students in discussion/workshop/studio sections
+  * Held office hours to help students with course content
+  * Point of contact for students regarding course and grading questions
+
+* PHYSICS 151  - Physics for the Life Sciences Laboratory I              Fall 2025 – Winter 2026
+  * Led and supervised laboratory experiments 
+  * Experience using Gradescope and managing Canvas page
+  * Main point of contact for students in my lab sections 
+
+
+Teaching Assistant, Ohio University:
+
+* PHYSICS 2051 Fall 2024
+  * Assisted lectures of calculus-based general physics I course  
+  * Tutored students in physics and math through Academic Achievement Center
   
-Service and leadership
+Involvement
 ======
-* Currently signed in to 43 different slack teams
+
+* UM Community of Physicists for Inclusion and Equity (CoPhIE) 	   	      08/2025 – Present 
+* UM Physics Graduate Council 						      05/2026 – Present
+* UMMNH Science Communication Fellow						        Fall 2026
+* DESI Discovery Labs contributor               Fall 2026 - Present

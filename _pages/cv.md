@@ -12,7 +12,7 @@ redirect_from:
 Education
 ======
 * Ph.D in Physics, University of Michigan (in progress)
-* B.S. in Astrophysics, Ohio University, 2021
+* B.S. in Astrophysics, Ohio University, 2025
 
 Work experience
 ======

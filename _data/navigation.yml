@@ -15,10 +15,10 @@ main:
     url: /talks/    
 
   - title: "Teaching"
-    url: /teaching/    
+    url: /teaching/   
+  
+  - title: "Involvement"
+    url: /involvement/
     
   - title: "CV"
     url: /cv/
-
-  - title: "Involvement"
-    url: /involvement/

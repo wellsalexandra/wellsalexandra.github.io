@@ -15,15 +15,17 @@ author_profile: true
   {% include archive-single-talk.html %}
 {% endfor %} -->
 
+* ESPA Science-on-Tap Talk *10/2026*
+  * "*Echoes of the Early Universe*"
+* DESI Collaboration Meeting Spotlight Talk *07/2026*
+  * "*Clustering of Damped Lyman-α Absorbers*"
+* American Astronomical Society 245th Meeting *01/2025*
+  * "*Recovery of S8 on Nonlinear Scales*"
+* DESI Collaboration Meeting Parallel Talk *12/2024*
+  * "*Recovery of S8 on Nonlinear Scales*"
 
-* DESI Collaboration Meeting Parallel Talk
-   *12/2024*
-* American Astronomical Society 245th Meeting
-  *01/2025*
-* DESI Collaboration Meeting Spotlight Talk
-  *07/2026*
-* ESPA Science-on-Tap Talk
-  *10/2026*
+
+
 
 
 ![desi-collab-meeting](/images/desi-meet.jpg)

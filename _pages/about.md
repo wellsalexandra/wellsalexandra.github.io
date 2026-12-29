@@ -10,6 +10,8 @@ redirect_from:
 ![orion-nebula-roman](/images/orion_header.png)
 *Image Credit: NASA, STScI, Caltech/IPAC*
 
+About me: 
+======
 Welcome to my page! I'm a cosmologist and PhD student interested in the large-scale structure of our universe. I work with Prof. Camille Avestruz in the Avestruz Lab for Computational Cosmology and Astrophysics. 
 
 My work focuses on data from the Dark Energy Spectroscopic Instrument (DESI) to place better constraints on the nature of dark energy. Take a look at the projects I'm involved in and feel free to reach out!  
